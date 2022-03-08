@@ -9,7 +9,8 @@ nest new <PROJECT_NAME> --directory .
 
 ```
 
-$ yarn add @nestjs/websockets
+$ npm install --save @nestjs/websockets
+$ npm install --save @nestjs/platform-socket.io
 
 $ nest g res CustomerResource
 
